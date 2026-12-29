@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schema/parking_policies.schema.json",
+  "title": "上海商场免费停车政策",
+  "description": "一条记录是一个地点的一项停车政策。商场记录用 mall_id 关联 data/malls.json。非商场地点的 mall_id 为空，用 place_id 关联 data/non_mall_places.json。",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "mall_id",
+      "place_id",
+      "mall_name",
+      "district",
+      "address",
+      "policy_type",
+      "condition",
+      "free_duration",
+      "applicable_time",
+      "valid_from",
+      "valid_until",
+      "source_url",
+      "source_name",
+      "source_date",
+      "checked_date",
+      "status",
+      "notes"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^SHMP-[0-9]{4}$",
+        "description": "政策记录编号，保持既有编号。"
+      },
+      "mall_id": {
+        "type": "string",
+        "description": "对应商场编号。非商场地点留空。",
+        "pattern": "^(|SHMALL-[0-9]{4})$"
+      },
+      "place_id": {
+        "type": "string",
+        "description": "非商场地点编号。商场记录留空。",
+        "pattern": "^(|SHPLACE-[0-9]{4})$"
+      },
+      "mall_name": {
+        "type": "string",
+        "minLength": 1,
+        "description": "来源中的地点名称。可能是车库名或别名，规范商场名以 mall_id 对应的 mall_name 为准。"
+      },
+      "district": {
+        "type": "string"
+      },
+      "address": {
+        "type": "string"
+      },
+      "policy_type": {
+        "type": "string",
+        "enum": [
+          "消费免停",
+          "会员免停",
+          "积分兑换",
+          "指定日期免停",
+          "其他"
+        ]
+      },
+      "condition": {
+        "type": "string"
+      },
+      "free_duration": {
+        "type": "string"
+      },
+      "applicable_time": {
+        "type": "string"
+      },
+      "valid_from": {
+        "type": "string"
+      },
+      "valid_until": {
+        "type": "string"
+      },
+      "source_url": {
+        "type": "string",
+        "minLength": 1,
+        "description": "来源链接。多个来源用 ' ; ' 分隔。回答时必须引用。"
+      },
+      "source_name": {
+        "type": "string"
+      },
+      "source_date": {
+        "type": "string"
+      },
+      "checked_date": {
+        "type": "string",
+        "description": "整理或核对日期。回答时必须引用。"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "有效",
+          "待复核",
+          "可能过期"
+        ]
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}

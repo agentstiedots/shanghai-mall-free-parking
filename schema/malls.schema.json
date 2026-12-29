@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schema/malls.schema.json",
+  "title": "上海商场大全",
+  "description": "商场名录。一条记录一家商场。本名单不是全市完整名单。",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "mall_id",
+      "mall_name",
+      "aliases",
+      "district",
+      "address",
+      "official_website",
+      "official_wechat",
+      "mall_type",
+      "in_parking_dataset",
+      "parking_dataset_names",
+      "source_url",
+      "source_name",
+      "source_date",
+      "checked_date",
+      "notes"
+    ],
+    "properties": {
+      "mall_id": {
+        "type": "string",
+        "pattern": "^SHMALL-[0-9]{4}$",
+        "description": "稳定编号，停车政策用它关联商场。"
+      },
+      "mall_name": {
+        "type": "string",
+        "minLength": 1,
+        "description": "规范名称。"
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "别名。CSV 中用全角竖线｜连接。"
+      },
+      "district": {
+        "type": "string",
+        "description": "行政区。"
+      },
+      "address": {
+        "type": "string",
+        "description": "地址。没有公开来源时为空字符串，不要补写。"
+      },
+      "official_website": {
+        "type": "string",
+        "description": "官网。未知时为空字符串。"
+      },
+      "official_wechat": {
+        "type": "string",
+        "description": "公众号名称。未知时为空字符串。"
+      },
+      "mall_type": {
+        "type": "string",
+        "enum": [
+          "购物中心",
+          "百货",
+          "奥特莱斯",
+          "商业街区",
+          "其他"
+        ]
+      },
+      "in_parking_dataset": {
+        "type": "string",
+        "enum": [
+          "是",
+          "否"
+        ],
+        "description": "是否已有停车政策记录。"
+      },
+      "parking_dataset_names": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "停车政策里出现过的 mall_name，含合并前的写法。"
+      },
+      "source_url": {
+        "type": "string",
+        "description": "本条进入名录时的主要来源。部分记录是本项目既有停车数据的相对路径，不是公开网页。"
+      },
+      "source_name": {
+        "type": "string"
+      },
+      "source_date": {
+        "type": "string",
+        "description": "来源日期，YYYY-MM-DD，未知则为空。"
+      },
+      "checked_date": {
+        "type": "string",
+        "description": "核对日期，YYYY-MM-DD。"
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}

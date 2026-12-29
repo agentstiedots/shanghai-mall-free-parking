@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schema/non_mall_places.schema.json",
+  "title": "非商场地点",
+  "description": "停车政策里出现、但不按商场收录的地点，例如仓储会员店、超市、家居卖场。不要把它们称为商场。",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "place_id",
+      "place_name",
+      "district",
+      "address",
+      "place_type",
+      "in_parking_dataset",
+      "reason",
+      "source_url",
+      "source_name",
+      "checked_date"
+    ],
+    "properties": {
+      "place_id": {
+        "type": "string",
+        "pattern": "^SHPLACE-[0-9]{4}$"
+      },
+      "place_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "district": {
+        "type": "string"
+      },
+      "address": {
+        "type": "string"
+      },
+      "place_type": {
+        "type": "string"
+      },
+      "in_parking_dataset": {
+        "type": "string",
+        "enum": [
+          "是",
+          "否"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      },
+      "source_url": {
+        "type": "string"
+      },
+      "source_name": {
+        "type": "string"
+      },
+      "checked_date": {
+        "type": "string"
+      }
+    }
+  }
+}
