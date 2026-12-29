@@ -85,7 +85,7 @@
       },
       "source_url": {
         "type": "string",
-        "description": "本条进入名录时的主要来源。部分记录是本项目既有停车数据的相对路径，不是公开网页。"
+        "description": "本条进入名录时的主要来源，使用公开网页。"
       },
       "source_name": {
         "type": "string"
