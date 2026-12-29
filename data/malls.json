@@ -1,0 +1,5136 @@
+[
+  {
+    "mall_id": "SHMALL-0001",
+    "mall_name": "BFC外滩金融中心",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "BFC外滩金融中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0002",
+    "mall_name": "上海K11",
+    "aliases": [
+      "K11 (上海市)",
+      "K11"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海K11"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0003",
+    "mall_name": "上海世茂广场",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0004",
+    "mall_name": "上海仙乐斯广场",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0005",
+    "mall_name": "上海市第一百货商店",
+    "aliases": [
+      "第一百货"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0006",
+    "mall_name": "上海新天地",
+    "aliases": [
+      "新天地",
+      "新天地东台里",
+      "上海新天地·太平湖公园车库",
+      "上海新天地·新天地广场车库",
+      "上海新天地·新天地时尚I车库",
+      "上海新天地·新天地时尚Ⅱ车库",
+      "上海新天地·湖滨道车库"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海新天地·太平湖公园车库",
+      "上海新天地·新天地广场车库",
+      "上海新天地·新天地时尚I车库",
+      "上海新天地·新天地时尚Ⅱ车库",
+      "上海新天地·湖滨道车库",
+      "新天地东台里"
+    ],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "合并停车数据中5个新天地车库名称；新天地东台里暂作别名"
+  },
+  {
+    "mall_id": "SHMALL-0007",
+    "mall_name": "上海来福士广场",
+    "aliases": [
+      "上海来福士广场（外滩）",
+      "来福士广场"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海来福士广场（外滩）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0008",
+    "mall_name": "上海科技京城",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "其他",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "偏电子商场，是否计入购物中心口径需自行判断"
+  },
+  {
+    "mall_id": "SHMALL-0009",
+    "mall_name": "上海迪美购物中心",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0010",
+    "mall_name": "中环广场",
+    "aliases": [
+      "中环广场 (上海市)"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "中环广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0011",
+    "mall_name": "博荟广场",
+    "aliases": [
+      "博荟广场 ONE EAST",
+      "BFC旁博荟"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "博荟广场 ONE EAST"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0012",
+    "mall_name": "外滩·中央",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "外滩·中央"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0013",
+    "mall_name": "外滩中心·潮方",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "外滩中心·潮方"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0014",
+    "mall_name": "外滩源",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0015",
+    "mall_name": "大上海时代广场",
+    "aliases": [
+      "大上海時代廣場"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "大上海时代广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0016",
+    "mall_name": "宏伊国际广场",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "宏伊国际广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0017",
+    "mall_name": "恒基名人购物中心",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "恒基名人购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0018",
+    "mall_name": "恒基旭辉天地",
+    "aliases": [
+      "恒基·旭辉天地"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0019",
+    "mall_name": "新世界城",
+    "aliases": [
+      "新世界",
+      "上海新世界",
+      "上海新世界新丸中心",
+      "新世界新丸中心NEW ONE",
+      "上海新世界新丸中心NEW ONE"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "赢商人气榜写作新世界新丸中心NEW ONE，是否已整体更名需核实"
+  },
+  {
+    "mall_id": "SHMALL-0020",
+    "mall_name": "日月光中心",
+    "aliases": [
+      "日月光中心 (黄浦区)",
+      "上海日月光中心"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "日月光中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0021",
+    "mall_name": "百米香榭",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0022",
+    "mall_name": "百联ZX创趣场",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0023",
+    "mall_name": "置地广场",
+    "aliases": [
+      "置地廣塲 (上海)",
+      "置地廣場"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0024",
+    "mall_name": "路易号",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "其他",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0025",
+    "mall_name": "香港广场",
+    "aliases": [
+      "香港廣場"
+    ],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0026",
+    "mall_name": "黄浦绿地缤纷城",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:黄浦区商场",
+    "source_name": "中文维基百科：Category:黄浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0027",
+    "mall_name": "龙凤PRSCO",
+    "aliases": [],
+    "district": "黄浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "龙凤PRSCO"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0028",
+    "mall_name": "GATE M 西岸凤巢",
+    "aliases": [
+      "GATE M西岸凤巢"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0029",
+    "mall_name": "GATE M 西岸梦中心",
+    "aliases": [
+      "Gate M西岸梦中心",
+      "上海Gate M西岸梦中心"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0030",
+    "mall_name": "ITC商场",
+    "aliases": [
+      "ONE ITC（国贸汇）",
+      "ONE ITC",
+      "国贸汇"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "ONE ITC（国贸汇）",
+      "ITC商场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "停车数据中ITC商场与ONE ITC（国贸汇）均出现，暂作同一商场"
+  },
+  {
+    "mall_id": "SHMALL-0031",
+    "mall_name": "上海六百",
+    "aliases": [
+      "新六百YOUNG",
+      "新六百"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "赢商网2026-09-16提到太平洋百货改造为新六百YOUNG"
+  },
+  {
+    "mall_id": "SHMALL-0032",
+    "mall_name": "上海嘉华中心",
+    "aliases": [
+      "上海嘉華中心"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0033",
+    "mall_name": "上海绿地中心",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0034",
+    "mall_name": "东方商厦徐汇店",
+    "aliases": [
+      "东方商厦"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0035",
+    "mall_name": "中星城",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0036",
+    "mall_name": "传媒港花园里",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0037",
+    "mall_name": "光启城购物中心",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "光启城购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0038",
+    "mall_name": "太平洋百货徐汇店",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "部分改造为新六百相关项目，现状需核实"
+  },
+  {
+    "mall_id": "SHMALL-0039",
+    "mall_name": "徐家汇中心",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0040",
+    "mall_name": "徐汇万科广场",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0041",
+    "mall_name": "徐汇滨江复星中心",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0042",
+    "mall_name": "星游城",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0043",
+    "mall_name": "汇联商厦",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0044",
+    "mall_name": "汇金广场",
+    "aliases": [
+      "汇金百货"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0045",
+    "mall_name": "港汇恒隆广场",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "港汇恒隆广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0046",
+    "mall_name": "漕河泾印象城",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "漕河泾印象城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0047",
+    "mall_name": "环贸iapm",
+    "aliases": [
+      "环贸iapm商场",
+      "IAPM Mall"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "环贸iapm"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0048",
+    "mall_name": "百联徐汇商业广场",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0049",
+    "mall_name": "美罗城",
+    "aliases": [
+      "Metro-City"
+    ],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0050",
+    "mall_name": "西岸中环",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:徐汇区商场",
+    "source_name": "中文维基百科：Category:徐汇区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0051",
+    "mall_name": "龙华会",
+    "aliases": [],
+    "district": "徐汇区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": "印力非标商业；区属按公开报道常见表述，需核实"
+  },
+  {
+    "mall_id": "SHMALL-0052",
+    "mall_name": "WYSH翡悦里",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0053",
+    "mall_name": "上海万都中心大厦",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "其他",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "含商业部分，业态需核实"
+  },
+  {
+    "mall_id": "SHMALL-0054",
+    "mall_name": "上海荟聚",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海荟聚"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0055",
+    "mall_name": "上海金虹桥国际中心",
+    "aliases": [
+      "上海金虹橋國際中心",
+      "金虹桥商场"
+    ],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "金虹桥商场"
+    ],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0056",
+    "mall_name": "上海长宁来福士广场",
+    "aliases": [
+      "长宁来福士"
+    ],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0057",
+    "mall_name": "光大安石虹桥中心",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0058",
+    "mall_name": "古北1699广场",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "古北1699广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0059",
+    "mall_name": "古北国际财富中心",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "古北国际财富中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0060",
+    "mall_name": "天山百盛优客",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "天山百盛优客"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0061",
+    "mall_name": "尚嘉中心",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "尚嘉中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0062",
+    "mall_name": "巴黎春天（天山店）",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "巴黎春天（天山店）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0063",
+    "mall_name": "晶耀虹桥",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "晶耀虹桥"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0064",
+    "mall_name": "汇金百货虹桥店",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "汇金百货虹桥店"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0065",
+    "mall_name": "玫瑰坊商业街",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0066",
+    "mall_name": "百联西郊购物中心",
+    "aliases": [
+      "Bailian Xijiao Shopping Mall"
+    ],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0067",
+    "mall_name": "缤谷广场",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "缤谷广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0068",
+    "mall_name": "虹桥南丰城",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "虹桥南丰城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0069",
+    "mall_name": "虹桥友谊商城",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0070",
+    "mall_name": "虹桥天都",
+    "aliases": [],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "虹桥天都"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0071",
+    "mall_name": "长宁大融城",
+    "aliases": [
+      "上海长宁Art Park大融城",
+      "长宁Art Park大融城"
+    ],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "长宁大融城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0072",
+    "mall_name": "龙之梦城市生活中心",
+    "aliases": [
+      "上海龙之梦城市生活中心",
+      "长宁龙之梦"
+    ],
+    "district": "长宁区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:长宁区商场",
+    "source_name": "中文维基百科：Category:长宁区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0073",
+    "mall_name": "上海CP静安",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:静安区商场",
+    "source_name": "中文维基百科：Category:静安区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0074",
+    "mall_name": "上海中信泰富广场",
+    "aliases": [
+      "中信泰富广场"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "中信泰富广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0075",
+    "mall_name": "上海久光中心（久光汇）",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海久光中心（久光汇）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0076",
+    "mall_name": "上海恒隆广场",
+    "aliases": [
+      "恒隆广场",
+      "Plaza 66"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:静安区商场",
+    "source_name": "中文维基百科：Category:静安区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0077",
+    "mall_name": "上海新南西集团",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "其他",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:静安区商场",
+    "source_name": "中文维基百科：Category:静安区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "维基分类收录，业态需核实"
+  },
+  {
+    "mall_id": "SHMALL-0078",
+    "mall_name": "上海苏河湾万象天地",
+    "aliases": [
+      "苏河湾万象天地"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "苏河湾万象天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0079",
+    "mall_name": "上海金融街购物中心",
+    "aliases": [
+      "金融街购物中心"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "金融街购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0080",
+    "mall_name": "上海静安大悦城",
+    "aliases": [
+      "静安大悦城"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "静安大悦城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0081",
+    "mall_name": "久光百货",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "久光百货"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0082",
+    "mall_name": "兴业太古汇",
+    "aliases": [
+      "興業太古滙",
+      "HKRI Taikoo Hui"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "兴业太古汇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0083",
+    "mall_name": "协信星光广场",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "协信星光广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0084",
+    "mall_name": "嘉里不夜城企业坊",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "嘉里不夜城企业坊"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0085",
+    "mall_name": "嘉里合集",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "嘉里合集"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0086",
+    "mall_name": "大宁中心广场",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:静安区商场",
+    "source_name": "中文维基百科：Category:静安区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0087",
+    "mall_name": "大宁国际",
+    "aliases": [
+      "大宁国际商业广场"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "大宁国际"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0088",
+    "mall_name": "晶品 CrystalGalleria",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "晶品 CrystalGalleria"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0089",
+    "mall_name": "梅龙镇广场",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:静安区商场",
+    "source_name": "中文维基百科：Category:静安区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0090",
+    "mall_name": "芮欧百货",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "芮欧百货"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0091",
+    "mall_name": "锦沧文华广场",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "锦沧文华广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0092",
+    "mall_name": "静安MOHO",
+    "aliases": [
+      "MOHOmall",
+      "静安MOHOmall"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "MOHOmall"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0093",
+    "mall_name": "静安嘉里中心",
+    "aliases": [],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "静安嘉里中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0094",
+    "mall_name": "静安大融城",
+    "aliases": [
+      "上海静安大融城"
+    ],
+    "district": "静安区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "静安大融城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0095",
+    "mall_name": "118广场",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0096",
+    "mall_name": "IMAGO我格广场",
+    "aliases": [
+      "我格广场"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0097",
+    "mall_name": "TOP金光汇",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0098",
+    "mall_name": "万辉宜川广场",
+    "aliases": [
+      "万辉·宜川广场"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0099",
+    "mall_name": "上海环球港",
+    "aliases": [
+      "环球港",
+      "Global Harbor"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0100",
+    "mall_name": "上海真如环宇城MAX",
+    "aliases": [
+      "真如环宇城",
+      "上海真如环宇城"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "真如环宇城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0101",
+    "mall_name": "上海长寿旭辉里",
+    "aliases": [
+      "上海长寿·旭辉里"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0102",
+    "mall_name": "上海长风大悦城",
+    "aliases": [
+      "长风大悦城",
+      "上海長風大悅城"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "长风大悦城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0103",
+    "mall_name": "亚新生活广场",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0104",
+    "mall_name": "信泰中心",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "信泰中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0105",
+    "mall_name": "天安千树",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "天安千树"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0106",
+    "mall_name": "星邻生活荟",
+    "aliases": [
+      "星邻·生活荟"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0107",
+    "mall_name": "桃源派",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "桃源派"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0108",
+    "mall_name": "百联中环购物广场",
+    "aliases": [
+      "百联中环购物中心"
+    ],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0109",
+    "mall_name": "近铁城市广场",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "近铁城市广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0110",
+    "mall_name": "金环广场",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:普陀区商场_(上海市)",
+    "source_name": "中文维基百科：Category:普陀区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0111",
+    "mall_name": "长风VIA商业广场",
+    "aliases": [],
+    "district": "普陀区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "长风VIA商业广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0112",
+    "mall_name": "上海中信广场",
+    "aliases": [
+      "上海中信廣場"
+    ],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:虹口区商场",
+    "source_name": "中文维基百科：Category:虹口区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0113",
+    "mall_name": "上海商务中心",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:虹口区商场",
+    "source_name": "中文维基百科：Category:虹口区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0114",
+    "mall_name": "上海星荟中心",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:虹口区商场",
+    "source_name": "中文维基百科：Category:虹口区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0115",
+    "mall_name": "上海瑞虹新天地",
+    "aliases": [
+      "瑞虹天地"
+    ],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "瑞虹天地"
+    ],
+    "source_url": "https://m.winshang.com/renqimall/?url=t84-c1",
+    "source_name": "赢商网人气购物中心排行榜（上海）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "赢商人气榜写作上海瑞虹新天地；停车数据写作瑞虹天地，暂关联"
+  },
+  {
+    "mall_id": "SHMALL-0116",
+    "mall_name": "上海白玉兰广场",
+    "aliases": [
+      "白玉兰广场",
+      "上海白玉蘭廣場"
+    ],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "白玉兰广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0117",
+    "mall_name": "今潮8弄",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:虹口区商场",
+    "source_name": "中文维基百科：Category:虹口区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0118",
+    "mall_name": "今雨荟",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "今雨荟"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0119",
+    "mall_name": "凯德虹口商业中心",
+    "aliases": [
+      "上海凯德虹口商业中心",
+      "虹口龙之梦"
+    ],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "虹口龙之梦"
+    ],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:虹口区商场",
+    "source_name": "中文维基百科：Category:虹口区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "停车数据中的虹口龙之梦常指凯德虹口/龙之梦，已作别名关联，需核对；虹口龙之梦与凯德虹口商业中心按常见说法关联，需核实"
+  },
+  {
+    "mall_id": "SHMALL-0120",
+    "mall_name": "北外滩来福士",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "北外滩来福士"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0121",
+    "mall_name": "滨港商业中心",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "滨港商业中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0122",
+    "mall_name": "瑞虹太阳宫",
+    "aliases": [],
+    "district": "虹口区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "瑞虹太阳宫"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0123",
+    "mall_name": "上海东方渔人码头",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:杨浦区商场",
+    "source_name": "中文维基百科：Category:杨浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0124",
+    "mall_name": "上海国际时尚中心",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "杨树浦路2866号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海国际时尚中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0125",
+    "mall_name": "五角场万达广场",
+    "aliases": [
+      "上海五角场万达广场"
+    ],
+    "district": "杨浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "五角场万达广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0126",
+    "mall_name": "五角场合生汇",
+    "aliases": [
+      "上海五角场合生汇"
+    ],
+    "district": "杨浦区",
+    "address": "翔殷路1099号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "五角场合生汇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0127",
+    "mall_name": "创智天地",
+    "aliases": [
+      "创智天地、大学路",
+      "大学路"
+    ],
+    "district": "杨浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "创智天地、大学路"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0128",
+    "mall_name": "国华广场",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "国华广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0129",
+    "mall_name": "悠方购物广场",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "殷行路1286号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "悠方购物广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0130",
+    "mall_name": "悠迈生活广场（东方商厦）",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "四平路2500号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "悠迈生活广场（东方商厦）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0131",
+    "mall_name": "新江湾城生活广场",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "国浩路179弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "新江湾城生活广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0132",
+    "mall_name": "欧尚购物中心",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "长阳路1750号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "欧尚购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0133",
+    "mall_name": "百联ZX造趣场",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:杨浦区商场",
+    "source_name": "中文维基百科：Category:杨浦区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0134",
+    "mall_name": "百联又一城",
+    "aliases": [
+      "百联又一城购物中心"
+    ],
+    "district": "杨浦区",
+    "address": "淞沪路8号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "百联又一城购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0135",
+    "mall_name": "百联滨江购物中心",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "平凉路1399号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "百联滨江购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0136",
+    "mall_name": "紫荆广场",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "控江路1628号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "紫荆广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0137",
+    "mall_name": "苏宁生活广场（五角场店）",
+    "aliases": [],
+    "district": "杨浦区",
+    "address": "邯郸路585号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "苏宁生活广场（五角场店）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0138",
+    "mall_name": "LCM置汇旭辉广场",
+    "aliases": [
+      "LCM",
+      "上海LCM置汇旭辉广场"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "LCM"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0139",
+    "mall_name": "PRISMA 新嘉中心",
+    "aliases": [
+      "PRISMA新嘉中心"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0140",
+    "mall_name": "丁香国际",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "丁香国际"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0141",
+    "mall_name": "上海临港万达广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "浦东新区鸿音路2555号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0142",
+    "mall_name": "上海云璟万象天地",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/上海云璟万象天地",
+    "source_name": "中文维基百科：上海云璟万象天地",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "维基百科记载2026-12-17正式开业"
+  },
+  {
+    "mall_id": "SHMALL-0143",
+    "mall_name": "上海周浦万达广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0144",
+    "mall_name": "上海国金中心",
+    "aliases": [
+      "上海国金中心 IFC",
+      "上海国际金融中心",
+      "Shanghai IFC",
+      "上海国金中心IFC"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海国金中心 IFC"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0145",
+    "mall_name": "上海森兰印象城",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": "印力文章：计划2026年开业"
+  },
+  {
+    "mall_id": "SHMALL-0146",
+    "mall_name": "上海浦发时光里",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "浦东新区浦三路3088号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/上海浦发时光里",
+    "source_name": "中文维基百科：上海浦发时光里",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "维基百科记载2026-09-30开业"
+  },
+  {
+    "mall_id": "SHMALL-0147",
+    "mall_name": "上海蓝鲸世界购物中心",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0148",
+    "mall_name": "世博天地",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "世博天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0149",
+    "mall_name": "世博源",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "上南路168号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "世博源"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0150",
+    "mall_name": "世纪汇",
+    "aliases": [
+      "世纪汇广场",
+      "上海世纪汇广场"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "世纪汇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0151",
+    "mall_name": "东方意德城",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "东方意德城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0152",
+    "mall_name": "佛罗伦萨小镇",
+    "aliases": [
+      "弗罗伦萨小镇"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "奥特莱斯",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "弗罗伦萨小镇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0153",
+    "mall_name": "保利浦开金融中心",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0154",
+    "mall_name": "光合新座",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "光合新座"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0155",
+    "mall_name": "前滩公园巷",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "前滩公园巷"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0156",
+    "mall_name": "前滩太古里",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "前滩太古里"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0157",
+    "mall_name": "华润时代广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "华润时代广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0158",
+    "mall_name": "唐镇印象天地",
+    "aliases": [
+      "浦发唐城印象天地",
+      "浦发唐城印象天地（一期）"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "唐镇印象天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0159",
+    "mall_name": "唐镇阳光天地",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "唐镇高科东路777弄1号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "唐镇阳光天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0160",
+    "mall_name": "啦啦宝都",
+    "aliases": [
+      "啦啦宝都上海金桥"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "啦啦宝都"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0161",
+    "mall_name": "复地活动城",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "复地活动城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0162",
+    "mall_name": "富荟广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "樱花路80弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "富荟广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0163",
+    "mall_name": "富都滨江",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "富都滨江"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0164",
+    "mall_name": "尚悦湾",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "尚悦湾"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0165",
+    "mall_name": "晶耀前滩",
+    "aliases": [
+      "上海晶耀前滩"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0166",
+    "mall_name": "森兰商都",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "张杨北路2988号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "森兰商都"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0167",
+    "mall_name": "森宏购物广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "长清路1200号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "森宏购物广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0168",
+    "mall_name": "正大广场",
+    "aliases": [
+      "Super Brand Mall"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0169",
+    "mall_name": "比斯特上海购物村",
+    "aliases": [
+      "比斯特购物村"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "奥特莱斯",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0170",
+    "mall_name": "汇智广场",
+    "aliases": [
+      "汇智国际商业中心"
+    ],
+    "district": "浦东新区",
+    "address": "金科路3057号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "汇智广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0171",
+    "mall_name": "浦东嘉里城",
+    "aliases": [
+      "上海浦东嘉里城"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0172",
+    "mall_name": "浦发三林印象汇",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0173",
+    "mall_name": "浦发唐镇印象汇",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": "印力文章：2025-09-28开业"
+  },
+  {
+    "mall_id": "SHMALL-0174",
+    "mall_name": "港城广场",
+    "aliases": [
+      "港城新天地"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "港城新天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0175",
+    "mall_name": "环球金融中心",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "环球金融中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0176",
+    "mall_name": "百联川沙购物中心",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "川沙路5558号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "百联川沙购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0177",
+    "mall_name": "盈丰天地（原云汇天地）",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "盈丰天地（原云汇天地）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0178",
+    "mall_name": "福山荟",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "福山荟"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0179",
+    "mall_name": "绿地乐和城",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "绿地乐和城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0180",
+    "mall_name": "老佛爷百货",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "百货",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "老佛爷百货"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0181",
+    "mall_name": "联洋广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "联洋广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0182",
+    "mall_name": "花木时光里",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "花木时光里"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0183",
+    "mall_name": "证大大拇指",
+    "aliases": [
+      "证大大拇指广场"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "证大大拇指"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0184",
+    "mall_name": "金桥国际商业广场",
+    "aliases": [
+      "上海金桥国际商业广场"
+    ],
+    "district": "浦东新区",
+    "address": "张杨路3611号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "金桥国际商业广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0185",
+    "mall_name": "金桥太茂",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "金桥太茂"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0186",
+    "mall_name": "长泰广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "祖冲之路金科路2889号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "长泰广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0187",
+    "mall_name": "阳光天地",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "阳光天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0188",
+    "mall_name": "陆家嘴1885广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0189",
+    "mall_name": "陆家嘴96广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0190",
+    "mall_name": "陆家嘴中心L+Mall",
+    "aliases": [
+      "L+Mall"
+    ],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:浦东新区商场",
+    "source_name": "中文维基百科：Category:浦东新区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0191",
+    "mall_name": "陆悦天地",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://news.winshang.com/html/074/2165.html",
+    "source_name": "赢商网：这5年，上海商业更“国际了”",
+    "source_date": "2026-09-16",
+    "checked_date": "2026-12-29",
+    "notes": "赢商网文称2025年入市大体量项目（约16.6万方）"
+  },
+  {
+    "mall_id": "SHMALL-0192",
+    "mall_name": "龙阳广场",
+    "aliases": [],
+    "district": "浦东新区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "龙阳广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0193",
+    "mall_name": "PJC平金中心",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区七莘路1599弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "PJC平金中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0194",
+    "mall_name": "TODTOWN天荟广场",
+    "aliases": [
+      "天荟",
+      "天薈"
+    ],
+    "district": "闵行区",
+    "address": "闵行沪闵路6333号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "TODTOWN天荟广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0195",
+    "mall_name": "七宝宝龙城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区漕宝路3299弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "七宝宝龙城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0196",
+    "mall_name": "七宝领展广场",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区漕宝路3366号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "七宝领展广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0197",
+    "mall_name": "上海万象城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区吴中路1599号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海万象城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0198",
+    "mall_name": "上海南方商城",
+    "aliases": [
+      "南方商城"
+    ],
+    "district": "闵行区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:闵行区商场",
+    "source_name": "中文维基百科：Category:闵行区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "与百联南方购物中心是否同一项目需核实"
+  },
+  {
+    "mall_id": "SHMALL-0199",
+    "mall_name": "上海天空万科广场",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0200",
+    "mall_name": "上海浦江万达广场",
+    "aliases": [
+      "浦江万达广场"
+    ],
+    "district": "闵行区",
+    "address": "闵行区永跃路360号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海浦江万达广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0201",
+    "mall_name": "上海浦江欢乐颂",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区陈行公路2688号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海浦江欢乐颂"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0202",
+    "mall_name": "上海爱琴海购物公园",
+    "aliases": [
+      "闵行爱琴海购物中心",
+      "爱琴海购物公园"
+    ],
+    "district": "闵行区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:闵行区商场",
+    "source_name": "中文维基百科：Category:闵行区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0203",
+    "mall_name": "上海颛桥万达广场",
+    "aliases": [
+      "闵行颛桥万达广场"
+    ],
+    "district": "闵行区",
+    "address": "闵行区都市路2700号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0204",
+    "mall_name": "上海马桥万达广场",
+    "aliases": [
+      "马桥万达广场"
+    ],
+    "district": "闵行区",
+    "address": "闵行区富岩路121号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海马桥万达广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0205",
+    "mall_name": "井亭天地",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区虹泉路1078号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "井亭天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0206",
+    "mall_name": "京东MALL",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区漕宝路3509号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "京东MALL"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0207",
+    "mall_name": "仲盛世界商城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区都市路5001号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "仲盛世界商城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0208",
+    "mall_name": "先番城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "先番城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0209",
+    "mall_name": "凯德闵行商业中心",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区沪闵路6088号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "凯德闵行商业中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0210",
+    "mall_name": "力波九坊",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区虹梅南路379弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "力波九坊"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0211",
+    "mall_name": "吴泾宝龙城市广场",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区剑川路438号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "吴泾宝龙城市广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0212",
+    "mall_name": "山钢和润荟",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "山钢和润荟"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0213",
+    "mall_name": "浦江城市生活广场",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区江月路1850弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "浦江城市生活广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0214",
+    "mall_name": "海梦一方",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区莲花南路1389号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "海梦一方"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0215",
+    "mall_name": "漫游城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区闵虹路8号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "漫游城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0216",
+    "mall_name": "百联南方购物中心",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区沪闵路7388号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "百联南方购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0217",
+    "mall_name": "红象汇",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区虹莘路2077号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "红象汇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0218",
+    "mall_name": "莘庄维璟印象城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区七莘路1507号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "莘庄维璟印象城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0219",
+    "mall_name": "虹桥丽宝广场",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "虹桥丽宝广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0220",
+    "mall_name": "虹桥前湾印象城MEGA",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区联友路388号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "虹桥前湾印象城MEGA"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0221",
+    "mall_name": "虹桥新天地",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区申长路688号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "商业街区",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "虹桥新天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0222",
+    "mall_name": "金悦乐方",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区鹤庆路900号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "金悦乐方"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0223",
+    "mall_name": "阿拉城",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区先锋街66号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "阿拉城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0224",
+    "mall_name": "马桥龙湖星悦荟",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区银春路2221弄",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "马桥龙湖星悦荟"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0225",
+    "mall_name": "龙湖上海虹桥天街",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区申长路869号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "龙湖上海虹桥天街"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0226",
+    "mall_name": "龙湖上海闵行天街",
+    "aliases": [],
+    "district": "闵行区",
+    "address": "闵行区剑川路1000号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "龙湖上海闵行天街"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0227",
+    "mall_name": "万嘉商业",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "万嘉商业"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0228",
+    "mall_name": "上海东方国贸",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:宝山区商场",
+    "source_name": "中文维基百科：Category:宝山区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0229",
+    "mall_name": "上海中集美兰湖金地广场",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://m.winshang.com/renqimall/?url=t84-c1",
+    "source_name": "赢商网人气购物中心排行榜（上海）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0230",
+    "mall_name": "上海宝山万达广场",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "宝山区一二八纪念路968号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0231",
+    "mall_name": "上海海上世界",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海海上世界"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0232",
+    "mall_name": "宝乐汇印象城",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "宝乐汇印象城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0233",
+    "mall_name": "日月光中心（宝山区）",
+    "aliases": [
+      "宝山日月光",
+      "日月光中心 (宝山区)"
+    ],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "宝山日月光"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0234",
+    "mall_name": "经纬汇",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "经纬汇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0235",
+    "mall_name": "黄金广场",
+    "aliases": [
+      "黄金广场 (上海)"
+    ],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:宝山区商场",
+    "source_name": "中文维基百科：Category:宝山区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0236",
+    "mall_name": "龙湖上海宝山天街",
+    "aliases": [],
+    "district": "宝山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://m.winshang.com/renqimall/?url=t84-c1",
+    "source_name": "赢商网人气购物中心排行榜（上海）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0237",
+    "mall_name": "上海中信泰富万达广场",
+    "aliases": [
+      "嘉定新城万达广场"
+    ],
+    "district": "嘉定区",
+    "address": "嘉定区胜辛路426号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "嘉定新城万达广场"
+    ],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "停车数据写作嘉定新城万达广场；维基/买购为中信泰富万达广场，暂作同一项目；公开名单多为中信泰富万达广场"
+  },
+  {
+    "mall_id": "SHMALL-0238",
+    "mall_name": "上海南翔印象城MEGA",
+    "aliases": [
+      "南翔印象城MEGA",
+      "印象城MEGA"
+    ],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:嘉定区商场",
+    "source_name": "中文维基百科：Category:嘉定区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0239",
+    "mall_name": "上海嘉定宝龙广场",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://m.winshang.com/renqimall/?url=t84-c1",
+    "source_name": "赢商网人气购物中心排行榜（上海）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0240",
+    "mall_name": "中冶祥腾城市广场",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:嘉定区商场",
+    "source_name": "中文维基百科：Category:嘉定区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0241",
+    "mall_name": "云翔未来城（云翔荟）",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "云翔未来城（云翔荟）"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0242",
+    "mall_name": "嘉亭荟",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:嘉定区商场",
+    "source_name": "中文维基百科：Category:嘉定区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0243",
+    "mall_name": "嘉定TSF购物中心",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "嘉定TSF购物中心"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0244",
+    "mall_name": "嘉定大融城",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "嘉定大融城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0245",
+    "mall_name": "嘉定日月光",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "嘉定日月光"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0246",
+    "mall_name": "富友欣辰里",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "富友欣辰里"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0247",
+    "mall_name": "江桥万达广场",
+    "aliases": [
+      "上海江桥万达广场"
+    ],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "江桥万达广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0248",
+    "mall_name": "龙湖江桥欢肆",
+    "aliases": [],
+    "district": "嘉定区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "龙湖江桥欢肆"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0249",
+    "mall_name": "上海泗泾招商花园城",
+    "aliases": [],
+    "district": "松江区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/wiki/Category:松江区商场",
+    "source_name": "中文维基百科：Category:松江区商场",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0250",
+    "mall_name": "佘山旭辉里",
+    "aliases": [],
+    "district": "松江区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "佘山旭辉里"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0251",
+    "mall_name": "松江万达广场",
+    "aliases": [
+      "上海松江万达广场"
+    ],
+    "district": "松江区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "松江万达广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0252",
+    "mall_name": "松江印象城",
+    "aliases": [],
+    "district": "松江区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.sohu.com/a/957859045_121119292",
+    "source_name": "搜狐：盘点印力上海的2025",
+    "source_date": "2025-11-24",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0253",
+    "mall_name": "松江方邻泗泾",
+    "aliases": [],
+    "district": "松江区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "松江方邻泗泾"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0254",
+    "mall_name": "松江龙湖云廊",
+    "aliases": [],
+    "district": "松江区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "松江龙湖云廊"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0255",
+    "mall_name": "399广场",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "399广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0256",
+    "mall_name": "上海青浦万达茂",
+    "aliases": [
+      "青浦万达",
+      "青浦万达广场"
+    ],
+    "district": "青浦区",
+    "address": "青浦区淀山湖大道851号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "青浦万达"
+    ],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0257",
+    "mall_name": "东渡蛙城",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "东渡蛙城"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0258",
+    "mall_name": "元祖梦世界",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "元祖梦世界"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0259",
+    "mall_name": "夏都小镇",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "夏都小镇"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0260",
+    "mall_name": "富绅时代",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "富绅时代"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0261",
+    "mall_name": "百联青浦奥特莱斯广场",
+    "aliases": [
+      "青浦奥特莱斯",
+      "百联奥特莱斯"
+    ],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "奥特莱斯",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "青浦奥特莱斯"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0262",
+    "mall_name": "绿洲智谷花园里",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "绿洲智谷花园里"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0263",
+    "mall_name": "蟠龙天地",
+    "aliases": [
+      "上海蟠龙新天地",
+      "蟠龙新天地"
+    ],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "蟠龙天地"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0264",
+    "mall_name": "青浦吾悦广场",
+    "aliases": [],
+    "district": "青浦区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "青浦吾悦广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0265",
+    "mall_name": "龙湖上海奉贤天街",
+    "aliases": [],
+    "district": "奉贤区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "龙湖上海奉贤天街"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0266",
+    "mall_name": "龙湖上海金汇天街",
+    "aliases": [],
+    "district": "奉贤区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://www.longfor.com/detail/220_3c7687d57deaf23b6b56e5d7606d300d.html",
+    "source_name": "龙湖集团官网：龙湖金汇天街开业报道",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "龙湖官网报道为上海五大新城首座天街"
+  },
+  {
+    "mall_id": "SHMALL-0267",
+    "mall_name": "上海名悦广场",
+    "aliases": [],
+    "district": "金山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海名悦广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0268",
+    "mall_name": "上海金山万达广场",
+    "aliases": [
+      "金山万达广场"
+    ],
+    "district": "金山区",
+    "address": "",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "是",
+    "parking_dataset_names": [
+      "上海金山万达广场"
+    ],
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": ""
+  },
+  {
+    "mall_id": "SHMALL-0269",
+    "mall_name": "上海崇明万达广场",
+    "aliases": [],
+    "district": "崇明区",
+    "address": "崇明区城桥镇崇明大道8388号",
+    "official_website": "",
+    "official_wechat": "",
+    "mall_type": "购物中心",
+    "in_parking_dataset": "否",
+    "parking_dataset_names": [],
+    "source_url": "https://zh.wikipedia.org/zh-hans/万达广场_(中国)",
+    "source_name": "维基百科：万达广场（中国）·上海市",
+    "source_date": "2026-12-29",
+    "checked_date": "2026-12-29",
+    "notes": "维基百科：2020-11-27开业，崇明区首个城市商业综合体"
+  }
+]

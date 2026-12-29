@@ -1,0 +1,50 @@
+[
+  {
+    "place_id": "SHPLACE-0001",
+    "place_name": "大润发（杨浦店）",
+    "district": "杨浦区",
+    "address": "黄兴路1618号",
+    "place_type": "超市",
+    "in_parking_dataset": "是",
+    "reason": "超市，不作为商场/购物中心收录",
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "checked_date": "2026-12-29"
+  },
+  {
+    "place_id": "SHPLACE-0002",
+    "place_name": "北蔡宜家",
+    "district": "浦东新区",
+    "address": "",
+    "place_type": "家居卖场",
+    "in_parking_dataset": "是",
+    "reason": "家居卖场，不作为商场/购物中心收录",
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "checked_date": "2026-12-29"
+  },
+  {
+    "place_id": "SHPLACE-0003",
+    "place_name": "上海嘉定山姆会员商店",
+    "district": "嘉定区",
+    "address": "",
+    "place_type": "仓储会员店",
+    "in_parking_dataset": "是",
+    "reason": "仓储式会员店，不作为商场/购物中心收录",
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "checked_date": "2026-12-29"
+  },
+  {
+    "place_id": "SHPLACE-0004",
+    "place_name": "大润发（南翔店）",
+    "district": "嘉定区",
+    "address": "嘉定区沪宜公路1000号",
+    "place_type": "超市",
+    "in_parking_dataset": "是",
+    "reason": "超市，不作为商场/购物中心收录",
+    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
+    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "checked_date": "2026-12-29"
+  }
+]
