@@ -12,8 +12,8 @@
     "parking_dataset_names": [
       "BFC外滩金融中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm ; https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇） ; 信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -34,8 +34,8 @@
     "parking_dataset_names": [
       "上海K11"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇） ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -141,8 +141,8 @@
     "parking_dataset_names": [
       "上海来福士广场（外滩）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -196,8 +196,8 @@
     "parking_dataset_names": [
       "中环广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -218,8 +218,8 @@
     "parking_dataset_names": [
       "博荟广场 ONE EAST"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm ; https://www.sina.cn/news/detail/5325974613001657.html",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇） ; 上海黄浦（黄浦区融媒体中心）微博：黄浦商场免费停车攻略，图片由区商务委提供",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -237,8 +237,8 @@
     "parking_dataset_names": [
       "外滩·中央"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -256,8 +256,8 @@
     "parking_dataset_names": [
       "外滩中心·潮方"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -294,8 +294,8 @@
     "parking_dataset_names": [
       "大上海时代广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -313,8 +313,8 @@
     "parking_dataset_names": [
       "宏伊国际广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -332,8 +332,8 @@
     "parking_dataset_names": [
       "恒基名人购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -396,8 +396,8 @@
     "parking_dataset_names": [
       "日月光中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -522,8 +522,8 @@
     "parking_dataset_names": [
       "龙凤PRSCO"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026729/308054.shtm",
+    "source_name": "上海本地宝：2026上海黄浦区免费停车攻略（商场篇）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -585,8 +585,8 @@
       "ONE ITC（国贸汇）",
       "ITC商场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026730/308097.shtm ; https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "上海本地宝：上海徐汇区商场停车收费标准+优惠停车攻略 ; 信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": "停车数据中ITC商场与ONE ITC（国贸汇）均出现，暂作同一商场"
@@ -713,8 +713,8 @@
     "parking_dataset_names": [
       "光启城购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -853,8 +853,8 @@
     "parking_dataset_names": [
       "港汇恒隆广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026730/308097.shtm",
+    "source_name": "上海本地宝：上海徐汇区商场停车收费标准+优惠停车攻略",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -872,8 +872,8 @@
     "parking_dataset_names": [
       "漕河泾印象城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -894,8 +894,8 @@
     "parking_dataset_names": [
       "环贸iapm"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026730/308097.shtm ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "上海本地宝：上海徐汇区商场停车收费标准+优惠停车攻略 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1017,8 +1017,8 @@
     "parking_dataset_names": [
       "上海荟聚"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1094,8 +1094,8 @@
     "parking_dataset_names": [
       "古北1699广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1113,8 +1113,8 @@
     "parking_dataset_names": [
       "古北国际财富中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.shcn.gov.cn/col314/20261129/1321531.html",
+    "source_name": "上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1132,8 +1132,8 @@
     "parking_dataset_names": [
       "天山百盛优客"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1151,8 +1151,8 @@
     "parking_dataset_names": [
       "尚嘉中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.shcn.gov.cn/col314/20261129/1321531.html",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1170,8 +1170,8 @@
     "parking_dataset_names": [
       "巴黎春天（天山店）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.shcn.gov.cn/col314/20261129/1321531.html",
+    "source_name": "上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1189,8 +1189,8 @@
     "parking_dataset_names": [
       "晶耀虹桥"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.shcn.gov.cn/col314/20261129/1321531.html",
+    "source_name": "上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1208,8 +1208,8 @@
     "parking_dataset_names": [
       "汇金百货虹桥店"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.shcn.gov.cn/col314/20261129/1321531.html",
+    "source_name": "上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1263,8 +1263,8 @@
     "parking_dataset_names": [
       "缤谷广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1282,8 +1282,8 @@
     "parking_dataset_names": [
       "虹桥南丰城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.shcn.gov.cn/col314/20261129/1321531.html ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1318,8 +1318,8 @@
     "parking_dataset_names": [
       "虹桥天都"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.shcn.gov.cn/col314/20261129/1321531.html",
+    "source_name": "上海市长宁区人民政府（上海长宁）：“惊喜券”、商圈抽奖活动……长宁跨年迎新消费季再加码",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1340,8 +1340,8 @@
     "parking_dataset_names": [
       "长宁大融城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1398,8 +1398,8 @@
     "parking_dataset_names": [
       "中信泰富广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1417,8 +1417,8 @@
     "parking_dataset_names": [
       "上海久光中心（久光汇）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1475,8 +1475,8 @@
     "parking_dataset_names": [
       "苏河湾万象天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1496,8 +1496,8 @@
     "parking_dataset_names": [
       "金融街购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1517,8 +1517,8 @@
     "parking_dataset_names": [
       "静安大悦城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1536,8 +1536,8 @@
     "parking_dataset_names": [
       "久光百货"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://news.qq.com/rain/a/20240813A08DZ500",
+    "source_name": "上海静安（静安区融媒体中心，腾讯新闻）：2024上海书展周边这些商场有停车优惠",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1558,8 +1558,8 @@
     "parking_dataset_names": [
       "兴业太古汇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1577,8 +1577,8 @@
     "parking_dataset_names": [
       "协信星光广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1596,8 +1596,8 @@
     "parking_dataset_names": [
       "嘉里不夜城企业坊"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1615,8 +1615,8 @@
     "parking_dataset_names": [
       "嘉里合集"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1653,8 +1653,8 @@
     "parking_dataset_names": [
       "大宁国际"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1672,8 +1672,8 @@
     "parking_dataset_names": [
       "晶品 CrystalGalleria"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486 ; https://news.qq.com/rain/a/20240813A08DZ500",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场 ; 上海静安（静安区融媒体中心，腾讯新闻）：2024上海书展周边这些商场有停车优惠",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1708,8 +1708,8 @@
     "parking_dataset_names": [
       "芮欧百货"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://news.qq.com/rain/a/20240813A08DZ500",
+    "source_name": "上海静安（静安区融媒体中心，腾讯新闻）：2024上海书展周边这些商场有停车优惠",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1727,8 +1727,8 @@
     "parking_dataset_names": [
       "锦沧文华广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://news.qq.com/rain/a/20240813A08DZ500",
+    "source_name": "上海静安（静安区融媒体中心，腾讯新闻）：2024上海书展周边这些商场有停车优惠",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1749,8 +1749,8 @@
     "parking_dataset_names": [
       "MOHOmall"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1768,8 +1768,8 @@
     "parking_dataset_names": [
       "静安嘉里中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://news.qq.com/rain/a/20240813A08DZ500",
+    "source_name": "上海静安（静安区融媒体中心，腾讯新闻）：2024上海书展周边这些商场有停车优惠",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1789,8 +1789,8 @@
     "parking_dataset_names": [
       "静安大融城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1903,8 +1903,8 @@
     "parking_dataset_names": [
       "真如环宇城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1944,8 +1944,8 @@
     "parking_dataset_names": [
       "长风大悦城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1980,8 +1980,8 @@
     "parking_dataset_names": [
       "信泰中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -1999,8 +1999,8 @@
     "parking_dataset_names": [
       "天安千树"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2037,8 +2037,8 @@
     "parking_dataset_names": [
       "桃源派"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2075,8 +2075,8 @@
     "parking_dataset_names": [
       "近铁城市广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2111,8 +2111,8 @@
     "parking_dataset_names": [
       "长风VIA商业广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2207,8 +2207,8 @@
     "parking_dataset_names": [
       "白玉兰广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486 ; https://sh.bendibao.com/youhui/2026121/310701.shtm",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场 ; 上海本地宝：2026年上海虹口跨年迎新消费季消费券+停车券+商圈活动（内容与上海虹口官方网易号2026-12-01文章一致）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2243,8 +2243,8 @@
     "parking_dataset_names": [
       "今雨荟"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2284,8 +2284,8 @@
     "parking_dataset_names": [
       "北外滩来福士"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026121/310701.shtm",
+    "source_name": "上海本地宝：2026年上海虹口跨年迎新消费季消费券+停车券+商圈活动（内容与上海虹口官方网易号2026-12-01文章一致）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2303,8 +2303,8 @@
     "parking_dataset_names": [
       "滨港商业中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026121/310701.shtm",
+    "source_name": "上海本地宝：2026年上海虹口跨年迎新消费季消费券+停车券+商圈活动（内容与上海虹口官方网易号2026-12-01文章一致）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2322,8 +2322,8 @@
     "parking_dataset_names": [
       "瑞虹太阳宫"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/youhui/2026121/310701.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：2026年上海虹口跨年迎新消费季消费券+停车券+商圈活动（内容与上海虹口官方网易号2026-12-01文章一致）",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2358,8 +2358,8 @@
     "parking_dataset_names": [
       "上海国际时尚中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486 ; https://car.58.com/6312983/",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场 ; 58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2379,8 +2379,8 @@
     "parking_dataset_names": [
       "五角场万达广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026811/308330.shtm",
+    "source_name": "上海本地宝：上海杨浦区商场停车收费标准一栏",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2400,8 +2400,8 @@
     "parking_dataset_names": [
       "五角场合生汇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026811/308330.shtm ; https://car.58.com/6312983/",
+    "source_name": "上海本地宝：上海杨浦区商场停车收费标准一栏 ; 58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2422,8 +2422,8 @@
     "parking_dataset_names": [
       "创智天地、大学路"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026811/308330.shtm",
+    "source_name": "上海本地宝：上海杨浦区商场停车收费标准一栏",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2441,8 +2441,8 @@
     "parking_dataset_names": [
       "国华广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2460,8 +2460,8 @@
     "parking_dataset_names": [
       "悠方购物广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2479,8 +2479,8 @@
     "parking_dataset_names": [
       "悠迈生活广场（东方商厦）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2498,8 +2498,8 @@
     "parking_dataset_names": [
       "新江湾城生活广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2517,8 +2517,8 @@
     "parking_dataset_names": [
       "欧尚购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2555,8 +2555,8 @@
     "parking_dataset_names": [
       "百联又一城购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/ ; https://www.163.com/dy/article/LD0R6K8905348TJL.html",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？ ; 上海杨浦（杨浦区融媒体中心，网易号）：新一轮“杨MALL券”来啦！最高可享8.5折优惠",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2574,8 +2574,8 @@
     "parking_dataset_names": [
       "百联滨江购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2593,8 +2593,8 @@
     "parking_dataset_names": [
       "紫荆广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486 ; https://car.58.com/6312983/",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场 ; 58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2612,8 +2612,8 @@
     "parking_dataset_names": [
       "苏宁生活广场（五角场店）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2634,8 +2634,8 @@
     "parking_dataset_names": [
       "LCM"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2672,8 +2672,8 @@
     "parking_dataset_names": [
       "丁香国际"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2747,8 +2747,8 @@
     "parking_dataset_names": [
       "上海国金中心 IFC"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/news/2026730/308097.shtm",
+    "source_name": "上海本地宝：上海徐汇区商场停车收费标准+优惠停车攻略",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2817,8 +2817,8 @@
     "parking_dataset_names": [
       "世博天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2836,8 +2836,8 @@
     "parking_dataset_names": [
       "世博源"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2858,8 +2858,8 @@
     "parking_dataset_names": [
       "世纪汇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2877,8 +2877,8 @@
     "parking_dataset_names": [
       "东方意德城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2898,8 +2898,8 @@
     "parking_dataset_names": [
       "弗罗伦萨小镇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2934,8 +2934,8 @@
     "parking_dataset_names": [
       "光合新座"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2953,8 +2953,8 @@
     "parking_dataset_names": [
       "前滩公园巷"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2972,8 +2972,8 @@
     "parking_dataset_names": [
       "前滩太古里"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -2991,8 +2991,8 @@
     "parking_dataset_names": [
       "华润时代广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3013,8 +3013,8 @@
     "parking_dataset_names": [
       "唐镇印象天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3032,8 +3032,8 @@
     "parking_dataset_names": [
       "唐镇阳光天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3053,8 +3053,8 @@
     "parking_dataset_names": [
       "啦啦宝都"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3072,8 +3072,8 @@
     "parking_dataset_names": [
       "复地活动城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3091,8 +3091,8 @@
     "parking_dataset_names": [
       "富荟广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3110,8 +3110,8 @@
     "parking_dataset_names": [
       "富都滨江"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/LEOOE5MA0514A42S.html",
+    "source_name": "新闻晨报随申Hi（网易号）：领券满减、零点狂欢、首店快闪 跨年迎新全城商圈这样买最划算",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3129,8 +3129,8 @@
     "parking_dataset_names": [
       "尚悦湾"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3167,8 +3167,8 @@
     "parking_dataset_names": [
       "森兰商都"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3186,8 +3186,8 @@
     "parking_dataset_names": [
       "森宏购物广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3245,8 +3245,8 @@
     "parking_dataset_names": [
       "汇智广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3319,8 +3319,8 @@
     "parking_dataset_names": [
       "港城新天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3338,8 +3338,8 @@
     "parking_dataset_names": [
       "环球金融中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3357,8 +3357,8 @@
     "parking_dataset_names": [
       "百联川沙购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3376,8 +3376,8 @@
     "parking_dataset_names": [
       "盈丰天地（原云汇天地）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3395,8 +3395,8 @@
     "parking_dataset_names": [
       "福山荟"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3414,8 +3414,8 @@
     "parking_dataset_names": [
       "绿地乐和城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3433,8 +3433,8 @@
     "parking_dataset_names": [
       "老佛爷百货"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3452,8 +3452,8 @@
     "parking_dataset_names": [
       "联洋广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3471,8 +3471,8 @@
     "parking_dataset_names": [
       "花木时光里"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3492,8 +3492,8 @@
     "parking_dataset_names": [
       "证大大拇指"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3513,8 +3513,8 @@
     "parking_dataset_names": [
       "金桥国际商业广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3532,8 +3532,8 @@
     "parking_dataset_names": [
       "金桥太茂"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3551,8 +3551,8 @@
     "parking_dataset_names": [
       "长泰广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/ELDSHGVC05381ONJ.html",
+    "source_name": "炫停车（网易号）：干货【上海免费停车攻略-浦东新区】哪些商场可以免费停车？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3570,8 +3570,8 @@
     "parking_dataset_names": [
       "阳光天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3659,8 +3659,8 @@
     "parking_dataset_names": [
       "龙阳广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3678,8 +3678,8 @@
     "parking_dataset_names": [
       "PJC平金中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3700,8 +3700,8 @@
     "parking_dataset_names": [
       "TODTOWN天荟广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3719,8 +3719,8 @@
     "parking_dataset_names": [
       "七宝宝龙城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3738,8 +3738,8 @@
     "parking_dataset_names": [
       "七宝领展广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3757,8 +3757,8 @@
     "parking_dataset_names": [
       "上海万象城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3814,8 +3814,8 @@
     "parking_dataset_names": [
       "上海浦江万达广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3833,8 +3833,8 @@
     "parking_dataset_names": [
       "上海浦江欢乐颂"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3893,8 +3893,8 @@
     "parking_dataset_names": [
       "上海马桥万达广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3912,8 +3912,8 @@
     "parking_dataset_names": [
       "井亭天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3931,8 +3931,8 @@
     "parking_dataset_names": [
       "京东MALL"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3950,8 +3950,8 @@
     "parking_dataset_names": [
       "仲盛世界商城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/youhui/2026825/308692.shtm ; https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3969,8 +3969,8 @@
     "parking_dataset_names": [
       "先番城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -3988,8 +3988,8 @@
     "parking_dataset_names": [
       "凯德闵行商业中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4007,8 +4007,8 @@
     "parking_dataset_names": [
       "力波九坊"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4026,8 +4026,8 @@
     "parking_dataset_names": [
       "吴泾宝龙城市广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4045,8 +4045,8 @@
     "parking_dataset_names": [
       "山钢和润荟"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4064,8 +4064,8 @@
     "parking_dataset_names": [
       "浦江城市生活广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4083,8 +4083,8 @@
     "parking_dataset_names": [
       "海梦一方"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4102,8 +4102,8 @@
     "parking_dataset_names": [
       "漫游城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026825/308692.shtm ; https://www.sohu.com/a/750359240_391486 ; https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4121,8 +4121,8 @@
     "parking_dataset_names": [
       "百联南方购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4140,8 +4140,8 @@
     "parking_dataset_names": [
       "红象汇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4159,8 +4159,8 @@
     "parking_dataset_names": [
       "莘庄维璟印象城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4178,8 +4178,8 @@
     "parking_dataset_names": [
       "虹桥丽宝广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/750359240_391486",
+    "source_name": "魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4197,8 +4197,8 @@
     "parking_dataset_names": [
       "虹桥前湾印象城MEGA"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4216,8 +4216,8 @@
     "parking_dataset_names": [
       "虹桥新天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4235,8 +4235,8 @@
     "parking_dataset_names": [
       "金悦乐方"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm ; https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时 ; 上海本地宝：上海闵行区商场收费标准及停车优惠一览；上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4254,8 +4254,8 @@
     "parking_dataset_names": [
       "阿拉城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4273,8 +4273,8 @@
     "parking_dataset_names": [
       "马桥龙湖星悦荟"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4292,8 +4292,8 @@
     "parking_dataset_names": [
       "龙湖上海虹桥天街"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/youhui/2026825/308692.shtm",
+    "source_name": "上海本地宝：闵行商场停车优惠合集：最高免停12小时",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4311,8 +4311,8 @@
     "parking_dataset_names": [
       "龙湖上海闵行天街"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://sh.bendibao.com/traffic/2026811/308339.shtm",
+    "source_name": "上海本地宝：上海闵行区商场收费标准及停车优惠一览",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4330,8 +4330,8 @@
     "parking_dataset_names": [
       "万嘉商业"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4400,8 +4400,8 @@
     "parking_dataset_names": [
       "上海海上世界"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4419,8 +4419,8 @@
     "parking_dataset_names": [
       "宝乐汇印象城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4441,8 +4441,8 @@
     "parking_dataset_names": [
       "宝山日月光"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4460,8 +4460,8 @@
     "parking_dataset_names": [
       "经纬汇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://www.sohu.com/a/750359240_391486",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场 ; 魔都吃货小分队（搜狐号）：上海免费停车攻略，10个区，42座商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4590,8 +4590,8 @@
     "parking_dataset_names": [
       "云翔未来城（云翔荟）"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://c.m.163.com/news/a/LBB77F2K0514DADD.html",
+    "source_name": "尚虹桥（南翔生活网，网易号）：嘉定山姆会员店所在商业体！停车收费调整！",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4626,8 +4626,8 @@
     "parking_dataset_names": [
       "嘉定TSF购物中心"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4645,8 +4645,8 @@
     "parking_dataset_names": [
       "嘉定大融城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4664,8 +4664,8 @@
     "parking_dataset_names": [
       "嘉定日月光"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4683,8 +4683,8 @@
     "parking_dataset_names": [
       "富友欣辰里"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/L9UM230I0514DADD.html",
+    "source_name": "尚虹桥（南翔生活网，网易号）：刚刚！嘉定一商业体免费停车告示发布！",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4704,8 +4704,8 @@
     "parking_dataset_names": [
       "江桥万达广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.163.com/dy/article/L5GN223M0514DADD.html",
+    "source_name": "尚虹桥（南翔生活网，网易号）：嘉定2家大型商场停车规则调整！要吃3500元，才能免费停车1小时？",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4723,8 +4723,8 @@
     "parking_dataset_names": [
       "龙湖江桥欢肆"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4759,8 +4759,8 @@
     "parking_dataset_names": [
       "佘山旭辉里"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4780,8 +4780,8 @@
     "parking_dataset_names": [
       "松江万达广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpum5994164.shtml",
+    "source_name": "新浪财经转载：跨年有好戏，元旦有好价！松江商圈迎新节目单、优惠活动来了",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4816,8 +4816,8 @@
     "parking_dataset_names": [
       "松江方邻泗泾"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4835,8 +4835,8 @@
     "parking_dataset_names": [
       "松江龙湖云廊"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4854,8 +4854,8 @@
     "parking_dataset_names": [
       "399广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4895,8 +4895,8 @@
     "parking_dataset_names": [
       "东渡蛙城"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4914,8 +4914,8 @@
     "parking_dataset_names": [
       "元祖梦世界"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4933,8 +4933,8 @@
     "parking_dataset_names": [
       "夏都小镇"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4952,8 +4952,8 @@
     "parking_dataset_names": [
       "富绅时代"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4974,8 +4974,8 @@
     "parking_dataset_names": [
       "青浦奥特莱斯"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427 ; https://finance.sina.cn/2026-02-24/detail-inhnxaes3089932.d.html",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场；新民晚报（新浪网转载）：如此“优惠” 诚意几何 ; 信鸽停车（搜狐号）：上海各区1月份免费停车商场；新民晚报（新浪网转载）：如此“优惠” 诚意几何",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -4993,8 +4993,8 @@
     "parking_dataset_names": [
       "绿洲智谷花园里"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -5015,8 +5015,8 @@
     "parking_dataset_names": [
       "蟠龙天地"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -5034,8 +5034,8 @@
     "parking_dataset_names": [
       "青浦吾悦广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://finance.sina.cn/2026-02-24/detail-inhnxaes3089932.d.html",
+    "source_name": "新民晚报（新浪网转载）：如此“优惠” 诚意几何",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -5053,8 +5053,8 @@
     "parking_dataset_names": [
       "龙湖上海奉贤天街"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://finance.sina.cn/2026-02-24/detail-inhnxaes3089932.d.html ; https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1070127",
+    "source_name": "新民晚报（新浪网转载）：如此“优惠” 诚意几何；上观新闻（新民晚报）：小程序写“1H免费”，结账收7元！ ; 新民晚报（新浪网转载）：如此“优惠” 诚意几何；上观新闻（新民晚报）：小程序写“1H免费”，结账收7元！",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -5089,8 +5089,8 @@
     "parking_dataset_names": [
       "上海名悦广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""
@@ -5110,8 +5110,8 @@
     "parking_dataset_names": [
       "上海金山万达广场"
     ],
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sina.cn/news/detail/5334036961823552.html",
+    "source_name": "上海金山万达广场（官方认证微博，认证主体上海金山万达广场商业管理有限公司）：会员权益更新|停车优免新规则上线",
     "source_date": "2026-12-29",
     "checked_date": "2026-12-29",
     "notes": ""

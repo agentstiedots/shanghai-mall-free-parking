@@ -1,5 +1,5 @@
 ﻿place_id,place_name,district,address,place_type,in_parking_dataset,reason,source_url,source_name,checked_date
-SHPLACE-0001,大润发（杨浦店）,杨浦区,黄兴路1618号,超市,是,超市，不作为商场/购物中心收录,../shanghai-mall-parking/shanghai_mall_free_parking.csv,上海商场免费停车政策数据集（本项目既有数据）,2026-12-29
-SHPLACE-0002,北蔡宜家,浦东新区,,家居卖场,是,家居卖场，不作为商场/购物中心收录,../shanghai-mall-parking/shanghai_mall_free_parking.csv,上海商场免费停车政策数据集（本项目既有数据）,2026-12-29
-SHPLACE-0003,上海嘉定山姆会员商店,嘉定区,,仓储会员店,是,仓储式会员店，不作为商场/购物中心收录,../shanghai-mall-parking/shanghai_mall_free_parking.csv,上海商场免费停车政策数据集（本项目既有数据）,2026-12-29
-SHPLACE-0004,大润发（南翔店）,嘉定区,嘉定区沪宜公路1000号,超市,是,超市，不作为商场/购物中心收录,../shanghai-mall-parking/shanghai_mall_free_parking.csv,上海商场免费停车政策数据集（本项目既有数据）,2026-12-29
+SHPLACE-0001,大润发（杨浦店）,杨浦区,黄兴路1618号,超市,是,超市，不作为商场/购物中心收录,https://car.58.com/6312983/,58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？,2026-12-29
+SHPLACE-0002,北蔡宜家,浦东新区,,家居卖场,是,家居卖场，不作为商场/购物中心收录,https://www.sohu.com/a/977615640_122202427,信鸽停车（搜狐号）：上海各区1月份免费停车商场,2026-12-29
+SHPLACE-0003,上海嘉定山姆会员商店,嘉定区,,仓储会员店,是,仓储式会员店，不作为商场/购物中心收录,https://c.m.163.com/news/a/LBB77F2K0514DADD.html,尚虹桥（南翔生活网，网易号）：嘉定山姆会员店所在商业体！停车收费调整！,2026-12-29
+SHPLACE-0004,大润发（南翔店）,嘉定区,嘉定区沪宜公路1000号,超市,是,超市，不作为商场/购物中心收录,https://finance.sina.com.cn/wm/2026-09-27/doc-initfxsk0254596.shtml,上海嘉定（新浪财经转载）：2026年南翔国潮大会停车住宿全攻略，一键收藏！,2026-12-29

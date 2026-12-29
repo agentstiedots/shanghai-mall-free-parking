@@ -7,8 +7,8 @@
     "place_type": "超市",
     "in_parking_dataset": "是",
     "reason": "超市，不作为商场/购物中心收录",
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://car.58.com/6312983/",
+    "source_name": "58汽车：【上海免费停车攻略-杨浦区】哪些商场可以免费停车？",
     "checked_date": "2026-12-29"
   },
   {
@@ -19,8 +19,8 @@
     "place_type": "家居卖场",
     "in_parking_dataset": "是",
     "reason": "家居卖场，不作为商场/购物中心收录",
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://www.sohu.com/a/977615640_122202427",
+    "source_name": "信鸽停车（搜狐号）：上海各区1月份免费停车商场",
     "checked_date": "2026-12-29"
   },
   {
@@ -31,8 +31,8 @@
     "place_type": "仓储会员店",
     "in_parking_dataset": "是",
     "reason": "仓储式会员店，不作为商场/购物中心收录",
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://c.m.163.com/news/a/LBB77F2K0514DADD.html",
+    "source_name": "尚虹桥（南翔生活网，网易号）：嘉定山姆会员店所在商业体！停车收费调整！",
     "checked_date": "2026-12-29"
   },
   {
@@ -43,8 +43,8 @@
     "place_type": "超市",
     "in_parking_dataset": "是",
     "reason": "超市，不作为商场/购物中心收录",
-    "source_url": "../shanghai-mall-parking/shanghai_mall_free_parking.csv",
-    "source_name": "上海商场免费停车政策数据集（本项目既有数据）",
+    "source_url": "https://finance.sina.com.cn/wm/2026-09-27/doc-initfxsk0254596.shtml",
+    "source_name": "上海嘉定（新浪财经转载）：2026年南翔国潮大会停车住宿全攻略，一键收藏！",
     "checked_date": "2026-12-29"
   }
 ]
